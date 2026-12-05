@@ -1,0 +1,16 @@
+SAMPLE RESUME - FICTIONAL DATA
+
+PROFILE
+Entry-level data analyst interested in business intelligence and data-driven decision making.
+
+TECHNICAL SKILLS
+Python, SQL, Excel, Pandas, NumPy, Power BI, Tableau, Matplotlib, MySQL, Git, GitHub.
+
+PROJECTS
+Sales Data Analysis: Cleaned a sample sales dataset using Python and Pandas, queried records with SQL, and created a Power BI dashboard.
+
+EDUCATION
+Bachelor of Technology - Computer Science (sample only)
+
+NOTE
+This is fictional demonstration content. Replace it with your own resume when testing.

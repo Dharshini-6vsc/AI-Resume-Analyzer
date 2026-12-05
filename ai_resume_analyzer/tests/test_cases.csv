@@ -1,0 +1,9 @@
+Test ID,Input / Condition,Expected Result,Actual Result,Status
+TC01,Upload a valid text-based PDF resume,Text is extracted without an error,To be completed during testing,Pending
+TC02,Upload a valid DOCX resume,Paragraph text is extracted,To be completed during testing,Pending
+TC03,Upload an unsupported TXT file,Application rejects the file type,To be completed during testing,Pending
+TC04,Resume contains Python and SQL,Skills are detected,To be completed during testing,Pending
+TC05,Resume contains Data Analyst skills,Five roles are ranked and Data Analyst should rank strongly,To be completed during testing,Pending
+TC06,Choose Data Analyst target role,Found and missing skills are displayed,To be completed during testing,Pending
+TC07,Selected role has missing skills,Learning roadmap is generated,To be completed during testing,Pending
+TC08,Download report,Text report downloads successfully,To be completed during testing,Pending

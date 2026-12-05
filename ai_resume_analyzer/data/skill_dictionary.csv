@@ -1,0 +1,45 @@
+skill,category
+Python,Programming
+Java,Programming
+C,Programming
+C++,Programming
+C#,Programming
+JavaScript,Programming
+TypeScript,Programming
+HTML,Web
+CSS,Web
+SQL,Database
+MySQL,Database
+PostgreSQL,Database
+MongoDB,Database
+Excel,Analytics
+Power BI,Analytics
+Tableau,Analytics
+Pandas,Analytics
+NumPy,Analytics
+Matplotlib,Analytics
+machine learning,AI and ML
+deep learning,AI and ML
+scikit-learn,AI and ML
+TensorFlow,AI and ML
+PyTorch,AI and ML
+NLP,AI and ML
+transformers,AI and ML
+LLM,AI and ML
+RAG,AI and ML
+Hugging Face,AI and ML
+OpenCV,Computer Vision
+CNN,Computer Vision
+YOLO,Computer Vision
+FastAPI,Tools
+Flask,Tools
+Django,Tools
+Docker,Cloud and DevOps
+Kubernetes,Cloud and DevOps
+AWS,Cloud and DevOps
+Azure,Cloud and DevOps
+Git,Tools
+GitHub,Tools
+Linux,Tools
+REST APIs,Tools
+APIs,Tools

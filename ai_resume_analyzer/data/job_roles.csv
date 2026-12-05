@@ -1,0 +1,6 @@
+job_role,required_skills,description
+Data Analyst,Python|SQL|Excel|Pandas|Power BI,Analyse datasets and communicate insights through reports and dashboards
+Machine Learning Engineer,Python|machine learning|scikit-learn|FastAPI|Docker,Build deploy and maintain machine learning applications
+AI Engineer,Python|deep learning|LLM|RAG|APIs,Develop AI applications and integrate language models and services
+NLP Engineer,Python|NLP|transformers|Hugging Face,Build systems that process and understand human language
+Computer Vision Engineer,Python|OpenCV|CNN|YOLO,Develop applications that analyse images and video
